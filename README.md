@@ -7,7 +7,18 @@ Bug Craft Launcher（BCL）的公开更新源与安装包。
 - 每次发布先写清新增、修复、移除内容及兼容限制。GitHub Release 正文和 `latest.json` 的 `notes` 使用同一组变更说明，后者会显示在启动器内。
 - 先上传并核对应用包、源码包与 SHA-256，再更新清单。确认旧版可看到新版本、公开下载的哈希一致，且新版本不会提示重复更新。
 
-## 最新正式版：v1.1.8
+## 最新正式版：v1.1.10
+
+[下载 Mac 更新包、对应源码和 SHA-256 校验文件，或查看详细更新介绍](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/tag/v1.1.10)
+
+- 「设置 → BCL 账户」可更换本地头像或恢复正版 Minecraft 头像，并可选用 Touch ID 代替 BCL 密码解锁；密码仍可备用。
+- Modrinth 和 CurseForge 整合包可按版本和发布类型筛选，下载后自动安装成独立实例，立即显示在版本选择中；校验通过的现有文件直接复用。
+- BCL 账户页显示当前 Mac 配置。启动设置的狂飙模式与 Ultra 互斥，可能增加耗电和发热，不保证提高帧率。
+- 合入此前本地版本的无密码账户启动首屏和更新原位替换修复；完整更新介绍随包提供。
+
+仅发布 Apple Silicon Mac（macOS 14+），非强制更新，内部更新码 47、构建 454。使用 SHA-256 校验；应用为 ad-hoc 签名、未经 Apple 公证。不含 Windows 构建或第三方中文模组词库。
+
+## v1.1.8 历史更新
 
 [下载 Mac 更新包、对应源码和 SHA-256 校验文件，或查看详细更新介绍](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/tag/v1.1.8)
 
