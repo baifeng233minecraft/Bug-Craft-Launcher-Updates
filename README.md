@@ -7,7 +7,16 @@ Bug Craft Launcher（BCL）的公开更新源与安装包。
 - 每次发布先写清新增、修复、移除内容及兼容限制。GitHub Release 正文和 `latest.json` 的 `notes` 使用同一组变更说明，后者会显示在启动器内。
 - 先上传并核对应用包、源码包与 SHA-256，再更新清单。确认旧版可看到新版本、公开下载的哈希一致，且新版本不会提示重复更新。
 
-## 最新正式版：v1.1.12
+## 最新正式版：v1.1.15
+
+[下载 Mac 应用](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.15/BCL-macOS-v1.1.15-arm64.zip) · [对应源码](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.15/BCL-macOS-v1.1.15-source.zip) · [SHA-256](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.15/BCL-v1.1.15-SHA256SUMS.txt) · [详细更新介绍](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/tag/v1.1.15)
+
+- 点顶部枫叶，使用小枫查找模组、打开设置、启动实例或朗读文字。内置本机助手，可改用自选服务；Pro 可改名和调节语速。
+- 在「设置 → 个性化 → 主题」体验液态玻璃（内测）。修复切页闪空和窗口按钮变形，下载页复用已载入的版本列表。
+- 从 macOS 菜单栏控制启动器。在「版本设置 → 图形与视觉」为不同实例分别选择渲染器、启动尺寸和画质预设。
+- 本次正式版包含 v1.1.12 之后的累计改动。仅支持 Apple Silicon Mac（macOS 14+），非强制更新，内部更新码 52、构建 459。应用使用临时签名、未经 Apple 公证。源码请使用上方附件。
+
+## v1.1.12 历史更新
 
 [下载 Mac 更新包、对应源码和 SHA-256 校验文件，或查看详细更新介绍](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/tag/v1.1.12)
 
