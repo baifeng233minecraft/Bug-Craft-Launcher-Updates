@@ -7,7 +7,16 @@ Bug Craft Launcher（BCL）的公开更新源与安装包。
 - 每次发布先写清新增、修复、移除内容及兼容限制。GitHub Release 正文和 `latest.json` 的 `notes` 使用同一组变更说明，后者会显示在启动器内。
 - 先上传并核对应用包、源码包与 SHA-256，再更新清单。确认旧版可看到新版本、公开下载的哈希一致，且新版本不会提示重复更新。
 
-## 最新正式版：v1.1.15
+## 最新正式版：v1.1.16
+
+[下载 Mac 应用](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.16/BCL-macOS-v1.1.16-arm64.zip) · [对应源码](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.16/BCL-macOS-v1.1.16-source.zip) · [SHA-256](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.16/BCL-v1.1.16-SHA256SUMS.txt) · [详细更新介绍](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/tag/v1.1.16)
+
+- **下载地区调整：** 按公网 IP 判断，中国大陆地区不提供 Minecraft 和整合包下载及相关补下载。仍可启动已安装游戏、导入文件齐全的本地整合包、单独下载模组。
+- 原版游戏依赖和资源最多同时下载 6 个文件。修复大整合包清单读取可能卡住的问题，分批并行查询 CurseForge 文件资料，复用已校验文件。
+- 启动器和安装包体积更小。自动更新成功后清理对应的 ZIP；安装失败、需手动替换或文件校验不符时保留原文件。
+- 仅支持 Apple Silicon Mac（macOS 14+），非强制更新，内部更新码 53、构建 460。使用临时签名，未经 Apple 公证。请下载上方对应源码附件。
+
+## v1.1.15 历史更新
 
 [下载 Mac 应用](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.15/BCL-macOS-v1.1.15-arm64.zip) · [对应源码](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.15/BCL-macOS-v1.1.15-source.zip) · [SHA-256](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/download/v1.1.15/BCL-v1.1.15-SHA256SUMS.txt) · [详细更新介绍](https://github.com/baifeng233minecraft/Bug-Craft-Launcher-Updates/releases/tag/v1.1.15)
 
